@@ -37,7 +37,7 @@ function exception(){
 
 Functions should be **40 lines or less**, (unless justifiable).
 
-##### branches
+### branches
 
 #### when to branch
 
