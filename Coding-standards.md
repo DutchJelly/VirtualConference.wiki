@@ -1,5 +1,3 @@
-# Coding Standards
-
 ### Variables
 
 - We use **pascalCase** for variables. 
