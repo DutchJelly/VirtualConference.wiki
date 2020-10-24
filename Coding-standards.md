@@ -18,7 +18,7 @@ function helloWorld() {
     // empty line
     if(something === 2) {
         // code here
-    }else {
+    } else {
         // code here
     }
     // empty line
