@@ -89,8 +89,8 @@ For example:
 
 ##### Where to commit
 
-- all commit should be done on a branch created for a single functionality and the commit has to regard that functionality.
-- an exception is when a bugfix is made regarding other code, this is no problem but it should be mentioned in the commit message.
+- All commit should be done on a branch created for a single functionality and the commit has to regard that functionality.
+- An exception is when a bugfix is made regarding other code, this is no problem but it should be mentioned in the commit message.
 
 ##### When to commit
 
