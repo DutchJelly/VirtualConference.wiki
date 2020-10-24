@@ -79,9 +79,9 @@ For example:
         /**
          * Moves the caret to the desired place. This could be a selection.
          *
-         * @param {EditorState} explenation
-         * @param {CarotState} explenation
-         * @return {number} explenation
+         * @param {EditorState} explanation
+         * @param {CarotState} explanation
+         * @return {number} explanation
          */
     ```
 
