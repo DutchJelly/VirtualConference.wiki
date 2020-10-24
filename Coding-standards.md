@@ -43,7 +43,7 @@ Functions should be **40 lines or less**, (unless justifiable).
 
 - Whenever creating a functionality another branch should be created.
 - If a functionality composes multiple smaller functions new branches need to be made
-- A exception can be made when the smaller function can be done in a few lines.
+- An exception can be made when the smaller function can be done in a few lines.
 
 #### Branch naming
 
@@ -55,10 +55,10 @@ Functions should be **40 lines or less**, (unless justifiable).
 
 #### How to merge
 
-- for merging a pull request needs to be made and a reviewer needs to be selected.
-- the reviewer needs to test the code and either accept, edit or deny it.
-- if the reviewer does not accept the code and the code isnt easily fixed the code should be denied.
-- if this happens the reviewer needs to clearly state what doesnt work and what has to change. 
+- For merging a pull request needs to be made and a reviewer needs to be selected.
+- The reviewer needs to test the code and either accept, edit or deny it.
+- If the reviewer does not accept the code and the code isnt easily fixed the code should be denied.
+- If this happens the reviewer needs to clearly state what doesnt work and what has to change. 
 
 ### Comments
 
