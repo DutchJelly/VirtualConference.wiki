@@ -41,17 +41,17 @@ Functions should be **40 lines or less**, (unless justifiable).
 
 #### When to branch
 
-- whenever creating a functionality another branch should be created.
-- if a functionality composes multiple smaller functions new branches need to be made
+- Whenever creating a functionality another branch should be created.
+- If a functionality composes multiple smaller functions new branches need to be made
 - A exception can be made when the smaller function can be done in a few lines.
 
 #### Branch naming
 
-- the name of a branch should be sprint-sprintNumber-functionality-subfunctionality-etc.-...
+- The name of a branch should be sprint-sprintNumber-functionality-subfunctionality-etc.-...
 
 #### When to merge
 
-- a branch should be merged when the functionality is **ready**.
+- A branch should be merged when the functionality is **ready**.
 
 #### How to merge
 
