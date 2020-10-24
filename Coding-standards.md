@@ -33,40 +33,40 @@ function exception(){
 }
 ```
 
-### function length
+### Function length
 
 Functions should be **40 lines or less**, (unless justifiable).
 
-### branches
+### Branches
 
-#### when to branch
+#### When to branch
 
 - whenever creating a functionality another branch should be created.
 - if a functionality composes multiple smaller functions new branches need to be made
 - A exception can be made when the smaller function can be done in a few lines.
 
-#### branch naming
+#### Branch naming
 
 - the name of a branch should be sprint-sprintNumber-functionality-subfunctionality-etc.-...
 
-#### when to merge
+#### When to merge
 
 - a branch should be merged when the functionality is **ready**.
 
-#### how to merge
+#### How to merge
 
 - for merging a pull request needs to be made and a reviewer needs to be selected.
 - the reviewer needs to test the code and either accept, edit or deny it.
 - if the reviewer does not accept the code and the code isnt easily fixed the code should be denied.
 - if this happens the reviewer needs to clearly state what doesnt work and what has to change. 
 
-### comments
+### Comments
 
-##### formatting
+##### Formatting
 - We format clarifying or declaring comments like `// comment here`
 - For comments that show the scope we use `//scope`, for example `//if`.
 
-##### when to comment
+##### When to comment
 - We *only* use scope comments when the scope is hard to read for any programmer. Scope comments are for example `//if`.
 - For nontrivial calculations a comment is expected that specifies the result of the calculation. For example:
     ```js
