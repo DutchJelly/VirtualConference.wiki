@@ -33,9 +33,28 @@ function exception(){
 }
 ```
 
-### Function length
+#### Vue Page elements
 
-Functions should be **40 lines or less**, (unless justifiable).
+We format Vue templates like this:
+```js
+<template>
+  <main class="exampleMain">
+
+    <div class="exampleDiv">
+      <exampleButton
+        attributes="exampleAttribute"
+      />
+    </div>
+
+    <div class="exampleDiv2">
+      <exampleButton2
+        attributes="exampleAttribute2"
+      />
+    </div>
+
+  </main>
+</template>
+```
 
 ### Branches
 
