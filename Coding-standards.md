@@ -33,7 +33,7 @@ function exception(){
 }
 ```
 
-#### Vue Page elements
+#### Vue elements
 
 We format Vue templates like this:
 ```js
@@ -55,6 +55,41 @@ We format Vue templates like this:
   </main>
 </template>
 ```
+We format Vue scripts like this:
+```js
+<script>
+import example from 'example';
+
+export default {
+    name: 'Example',
+    components: {
+        Example: Example
+    },
+
+    data: function() {
+        return {
+            exampleVariable: exampleValue,
+        };
+    },
+};
+</script>
+```
+We format Vue styles like this:
+```js
+<style>
+.example_button {
+  display: inline-block;
+  colour: #FFFFFF;
+}
+
+#exampleID{
+    width: 700px;
+    height: 700px;
+    overflow: hidden;
+}
+</style>
+```
+
 
 ### Branches
 
