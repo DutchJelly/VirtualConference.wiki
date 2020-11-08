@@ -9,9 +9,9 @@ notable changes.
 
 ## [0.3] - 29-10-2020
 ### Added
-\+ Jitsi component functionalities
-\+ Temporary session handling
-\+ Improved display of user on map
+\+ Jitsi component functionalities <br />
+\+ Temporary session handling <br />
+\+ Improved display of user on map <br />
 
 ## [0.2] - 12-10-2020
 ### Added
