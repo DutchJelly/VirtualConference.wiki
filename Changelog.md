@@ -15,13 +15,13 @@ notable changes.
 
 ## [0.2] - 12-10-2020
 ### Added
-\+ Temporary Jitsi Component
-\+ Login Page
+\+ Temporary Jitsi Component <br />
+\+ Login Page <br />
 
 ## [0.1] - 28-09-2020
 ### Added
-\+ README.md
-\+ License
+\+ README.md <br />
+\+ License <br />
 
 ## [0.0] - DD-MM-2020
 ### Added
