@@ -1,5 +1,5 @@
 # Finalizing a release
-This file contains a description of how a new release of the project is formed.
+This page contains a description of how a new release of the project is formed.
 
 ## Commiting
 The master branch may only contain finalized releases of the project. In order to assure this, we have decided upon the following rules related to committing code to GitHub.
