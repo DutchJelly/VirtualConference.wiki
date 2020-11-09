@@ -7,21 +7,37 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 notable changes.
 
+## [0.4] - 16-10-2020
+### Added
+\+   <br />
+### changed
+\+   <br />
+
 ## [0.3] - 29-10-2020
 ### Added
 \+ Jitsi component functionalities <br />
 \+ Temporary session handling <br />
 \+ Improved display of user on map <br />
+\+ Login handling <br />
+\+ Ability to communicate with the database <br />
+\+ List of active users <br />
+\+ Changed coding standards <br />
+\+ Ability to invite other users to a call <br />
+\+ Ability to see other users on the map <br />
 
 ## [0.2] - 12-10-2020
 ### Added
 \+ Temporary Jitsi Component <br />
-\+ Login Page <br />
+\+ Frontend Login Page <br />
+\+ Vue.js environment <br />
+\+ Database <br />
 
 ## [0.1] - 28-09-2020
 ### Added
 \+ README.md <br />
 \+ License <br />
+\+ Coding standards <br />
+\+ Changelog <br />
 
 ## [0.0] - DD-MM-2020
 ### Added
