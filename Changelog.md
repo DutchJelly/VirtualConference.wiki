@@ -41,4 +41,5 @@ notable changes.
 
 ## [0.0] - DD-MM-2020
 ### Added
-???
+\+ Team members <br />
+\+ Github repository <br />
