@@ -39,7 +39,7 @@ notable changes.
 \+ Coding standards <br />
 \+ Changelog <br />
 
-## [0.0] - 21-09-2020
+## [0.0] - 15-09-2020
 ### Added
 \+ Team members <br />
 \+ Github repository <br />
