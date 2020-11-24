@@ -1,1 +1,1 @@
-[database design](https://app.diagrams.net/#G1H6EupXTkLCNloJui2KNEfwU_LudTbAg7)
+[Database design](https://app.diagrams.net/#G1H6EupXTkLCNloJui2KNEfwU_LudTbAg7)
