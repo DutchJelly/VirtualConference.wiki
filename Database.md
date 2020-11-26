@@ -1,1 +1,0 @@
-Database design can be found here: https://viewer.diagrams.net/#G1H6EupXTkLCNloJui2KNEfwU_LudTbAg7
