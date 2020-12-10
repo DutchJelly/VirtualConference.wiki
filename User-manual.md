@@ -11,7 +11,7 @@
 > You can choose to start three types of conversations:
 > > Private: no one else can join<br/>
 > > Open: others can ask if they can join<br/>
-> > Public: everyone can join (without asking for permission)
+> > Public: everyone can join (without asking for permission)<br/>
 > If someone invites you for a conversation, you can either accept or decline
 * If you want to join a conversation, you can click on any of the participants in that conversation
 > If applicable, a request to join will then be sent
