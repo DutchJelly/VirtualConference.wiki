@@ -9,7 +9,7 @@
 * On the right, you can see a list of the users in that room and also search for users (their picture will be highlighted)
 * If you want to start a conversation, you can click on another user
 * You can choose to start three types of conversations:
-> > Private: no one else can join;
+> > Private: no one else can join<br/>
 > > Open: others can ask if they can join;
 > > Public: everyone can join (without asking for permission)
 > If someone invites you for a conversation, you can either accept or decline
