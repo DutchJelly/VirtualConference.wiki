@@ -10,7 +10,7 @@
 * If you want to start a conversation, you can click on another user
 * You can choose to start three types of conversations:
 > > Private: no one else can join<br/>
-> > Open: others can ask if they can join;
+> > Open: others can ask if they can join<br/>
 > > Public: everyone can join (without asking for permission)
 > If someone invites you for a conversation, you can either accept or decline
 * If you want to join a conversation, you can click on any of the participants in that conversation
