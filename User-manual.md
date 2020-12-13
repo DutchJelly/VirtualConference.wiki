@@ -20,6 +20,5 @@
 * You can see whether people are in a conversation by the location of their avatar
 > Avatars automatically move towards eachother once a conversation starts
 ## Admin of the event
-* SVG file
+* The admin should create a floor plan in sozi. The file that sozi generates should be pasted in the src of iframe
 * Invite people to the event
-* Kick people out (?)
