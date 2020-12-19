@@ -62,7 +62,7 @@ type Message{
 ```
 
 **sockets**
-if accepted: `emit('newGroup')`
+if accepted: `emit('requestaccepted')`
 ```ts
 type Group{
     groupId: number,
@@ -72,7 +72,7 @@ type Group{
 }
 ```
 
-if declined: `emit('declinedRequest')`
+if declined: `emit('requestdeclined')`
 ```ts
 type Message{
     message: string
@@ -86,18 +86,27 @@ Joins a converation. If it's open you'll join and the response will be a room co
 ```ts
 type JoinConversation{
     sessionKey: string,
-    groupId: number,
+    groupId: number
 }
 ```
 
 **response**
-on success
+if success (open conversation)
 ```ts
 type Response{
-    roomCode: string
+    groupId: number,
+    roomCode: string,
+    memberIds: number[],
+    typeConversation: string
 }
 ```
-on decline
+if success (closed conversation)
+```ts
+type Response{
+    message: string
+}
+```
+if declined
 ```ts
 type ErrorMessage{
     message: string
@@ -105,11 +114,29 @@ type ErrorMessage{
 ```
 
 **sockets**
-if success: `emit('groupMemberUpdate')`
+if success (open conversation): `emit('roomupdate')`
 ```ts
-type NewMembers{
+type RoomData{
+    roomId: string,
+    users: {
+        username: string,
+        id: number,
+        image: string,
+        email: string
+    }[],
+    groups: {
+        memberIds: number[],
+        groupId: number,
+        typeConversation: string,
+    }[],
+}
+```
+if success (closed conversation): `emit('joinrequest')`
+```ts
+type RequestData{
+    id: number,
     groupId: number,
-    memberIds: number[]
+    senderId: number
 }
 ```
 
@@ -122,12 +149,11 @@ type LeaveConversation{
     groupId: number
 }
 ```
-**sockets**
-if success: `emit('groupMemberUpdate')`
+**response**
+if success
 ```ts
-type NewMembers{
-    groupId: number,
-    memberIds: number[]
+type Response{
+    message: string
 }
 ```
 
@@ -144,17 +170,21 @@ type ConversationRequest{
 
 
 **response**
+if success
+```ts
+type Response{
+    message: string
+}
+```
 
 **sockets**
-`emit('conversationrequest')`
+`emit('directrequest')`
 ```ts
-type ConversationRequest{
-    requestId: number,
-    User: { //with who
-        userId: number,
-        userName: string,
-    }
-    conversationType: string,
+type DirectRequest{
+    id: number,
+    type: string,
+    senderId: number,
+    sentToId: number
 }
 ```
 
@@ -176,12 +206,13 @@ type Room{
         username: string,
         id: number,
         image: string,
-        //... all user properties except the session key
-    } = [],
+        email: string
+    }[],
     groups: {
         memberIds: number[],
-        groupId: number
-    } = []
+        groupId: number,
+        typeConversation: string
+    }[]
 }
 ```
 or an error
@@ -191,4 +222,4 @@ type Error{
 }
 ```
 **sockets**
-`emit('userjoined')` with the new user
+`emit('roomupdate')` with the new user
