@@ -57,7 +57,7 @@ type Group{
 if declined
 ```ts
 type Message{
-    message: string,
+    message: string
 }
 ```
 
@@ -80,7 +80,7 @@ type Message{
 ```
 
 ### /joinconversation
-Joins a converation. If it's open you'll join and the response will be a room code. If it's a closed conversation, a conversation request will be created with an corresponding response of 'request sent to ...'.
+Joins a converation. If it's open you'll join and the response will be group id, room code, member ids and conversation type. If it's a closed conversation, a conversation request will be created with an corresponding response of 'request sent to ...'.
 
 **request**
 ```ts
@@ -128,7 +128,7 @@ type RoomData{
         memberIds: number[],
         groupId: number,
         typeConversation: string,
-    }[],
+    }[]
 }
 ```
 if success (closed conversation): `emit('joinrequest')`
@@ -164,7 +164,7 @@ type Response{
 type ConversationRequest{
     sessionKey: string,
     userId: number,
-    conversationType: string,
+    conversationType: string
 }
 ```
 
@@ -189,12 +189,12 @@ type DirectRequest{
 ```
 
 ### /joinRoom
-Join a room of the conference. (this is not a jitsi room, but a physical room)
+Join a room of the conference. (This is not a jitsi room, but a physical room)
 **request**
 ```ts
 type JoinRoom{
     sessionKey: string,
-    roomId: string,
+    roomId: string
 }
 ```
 
