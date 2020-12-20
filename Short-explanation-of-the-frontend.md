@@ -63,7 +63,7 @@
 ## Kamerview
 ### Layout:
   - De gehele kamer
-    > de gehele kamer bestaat voornamelijk uit Userspace en Sidebar.
+    > De gehele kamer bestaat voornamelijk uit Userspace en Sidebar.
     - Userspace
       > Dit is een componentruimte waarin alle gebruikerinteractie plaatsvindt van alle gesprekken.
     - Sidebar
@@ -105,9 +105,9 @@
 
 ### layout:
   - Hoofdscherm
-    > deel van het scherm waarin de locatie van de plattegrondbestand kan worden geselecteerd
+    > Deel van het scherm waarin de locatie van de plattegrondbestand kan worden geselecteerd
   - Sidebar
-    > deel van het scherm waarin alle gebruikers van alle kamers staan. (hier voegen we geen interacties nog aan toe.)
+    > Deel van het scherm waarin alle gebruikers van alle kamers staan. (hier voegen we geen interacties nog aan toe.)
 
 ### Components:
   - FileSelector component
