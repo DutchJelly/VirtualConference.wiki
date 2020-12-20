@@ -158,6 +158,6 @@ For example:
 
 ### Testing
 
-We try to maintain a 80% unit test coverage before merging. Each pull request has to specify how to run the corrosponding unit tests.
+We try to maintain a 80% unit test coverage before merging. Each pull request has to specify how to run the corresponding unit tests.
 
 The goal is to ensure that the master branch is always a working version. These tests help with ensuring this.
