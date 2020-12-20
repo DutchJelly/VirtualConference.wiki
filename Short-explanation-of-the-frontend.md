@@ -44,10 +44,10 @@
 ### Layout:
   - Iframe venster: ({plattegrond}.sozi.html)
     - sozi pagina (svg afbeelding)
-     >  Hierin bevindt zich de plattegrond waarin alle kamers een clickfunctie hebben om erheen te gaan
+      >  Hierin bevindt zich de plattegrond waarin alle kamers een clickfunctie hebben om erheen te gaan
     - Kamerknoppen naar kamer (Kamerobject gegevens opgehaald uit de joinRoom API Request)
-     >  Bij het drukken op een Kamerknop eerst de joinRoom API Request geactiveerd;
-     >  Hierna wordt het kamerscherm geladen.
+      >  Bij het drukken op een Kamerknop eerst de joinRoom API Request geactiveerd;
+      >  Hierna wordt het kamerscherm geladen.
   - Verstuurknop om uit te loggen
     >  Hier wordt de logout API Request geactiveerd.
 ### API Requests:
