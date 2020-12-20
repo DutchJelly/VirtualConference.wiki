@@ -68,7 +68,7 @@
       > Dit is een componentruimte waarin alle gebruikerinteractie plaatsvindt van alle gesprekken.
     - Sidebar
       > Dit is de componentruimte waarin informatie voor alle gebruikers worden getoont.
-    > de overige delen zijn "overlays" voor de gespreksfunctionaliteiten.
+    > De overige delen zijn "overlays" voor de gespreksfunctionaliteiten.
     - TimedInfoMessageBox
       > Dit is een popUp voor informatie
     - Conference
