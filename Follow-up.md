@@ -1,5 +1,5 @@
 # Follow-up suggestions
-* Option to login with Google and LinkedIn
+* Option to login with Google, LinkedIn and GitHub
 * See who is in which room in the floor plan overview
 * Add information to every room
 * Let users have a availability status (i.e. red -> in private call / unavailable, orange -> in open call, green -> available)
