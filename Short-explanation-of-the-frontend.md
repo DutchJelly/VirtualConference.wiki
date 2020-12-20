@@ -79,7 +79,7 @@
       > Dit is een popUp voor het specificeren welk type gesprek er gestart moet worden.
 ### Components:
   - Userspace
-    > Hierin worden de gebruikers en groepen aangegeven met een bolletje met daarop een afbeelding en als je erover hovert dan zie je de bijbehorende gebruikersnaam/groupsnaam.
+    > Hierin worden de gebruikers en groepen aangegeven met een bolletje met daarop een afbeelding en als je erover hovert dan zie je de bijbehorende gebruikersnaam/groepsnaam.
   - Sidebar
     > Hierin worden alle aanwezig gebruikers die in de huidige kamer zitten opgehaald uit de backend en weergegeven in een lijst.
   - TimedInfoMessageBox
