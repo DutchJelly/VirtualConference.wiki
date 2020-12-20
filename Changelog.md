@@ -23,7 +23,7 @@ notable changes.
 ### Added
 \+   <br />
 ### Changed
-\+   <br />
+\+  <br />
 
 ## [0.3] - 29-10-2020
 ### Added
