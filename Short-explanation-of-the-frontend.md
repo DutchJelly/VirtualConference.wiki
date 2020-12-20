@@ -79,11 +79,11 @@
       > Dit is een popUp voor het specificeren welk type gesprek er gestart moet worden.
 ### Components:
   - Userspace
-    > Dit is een componentruimte waarin alle gebruikerinteractie plaatsvindt van alle gesprekken.
+    > Hierin worden de gebruikers en groepen aangegeven met een bolletje met daarop een afbeelding en als je erover hovert dan zie je de bijbehorende gebruikersnaam/groupsnaam.
   - Sidebar
-    > Dit is de componentruimte waarin informatie voor alle gebruikers worden getoont.
+    > Hierin worden alle aanwezig gebruikers die in de huidige kamer zitten opgehaald uit de backend en weergegeven in een lijst.
   - TimedInfoMessageBox
-    > Dit is een popUp voor informatie
+    > Hierin worden de informaties weergegeven die opgehaald zijn van de functies die informatie willen laten zien in de frontend.
   - Conference
     > Hierin wordt de Jitsi venster weergegeven met close/leave knop als de parameter openConference op true staat. De toolbar buttons die bij de Jitsi venster wordt weergegeven worden aangepast naar de rol van de gebruiker (moderator/geen moderator). Wanneer de gebruiker op close/leave knop drukt, dan wordt de conversatie afgesloten.
   - ConformationPrompt
