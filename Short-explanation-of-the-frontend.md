@@ -65,7 +65,7 @@
   - De gehele kamer
     > de gehele kamer bestaat voornamelijk uit Userspace en Sidebar.
     - Userspace
-      > Dit is een componentruimte waarin alle gebruikerinteractie plaatsvindt van alle gesprekken
+      > Dit is een componentruimte waarin alle gebruikerinteractie plaatsvindt van alle gesprekken.
     - Sidebar
       > Dit is de componentruimte waarin informatie voor alle gebruikers worden getoont.
     > de overige delen zijn "overlays" voor de gespreksfunctionaliteiten.
@@ -79,34 +79,27 @@
       > Dit is een popUp voor het specificeren welk type gesprek er gestart moet worden.
 ### Components:
   - Userspace
-    > Toelichting wat er in de component gebeurt.
+    > Dit is een componentruimte waarin alle gebruikerinteractie plaatsvindt van alle gesprekken.
   - Sidebar
-    > Toelichting wat er in de component gebeurt.
+    > Dit is de componentruimte waarin informatie voor alle gebruikers worden getoont.
   - TimedInfoMessageBox
-    > Toelichting wat er in de component gebeurt.
+    > Dit is een popUp voor informatie
   - Conference
-    > Hier wordt de Jitsi venster weergegeven met close/leave knop als de parameter openConference op true staat. De toolbar buttons die bij de Jitsi venster wordt weergegeven worden aangepast naar de rol van de gebruiker (moderator/geen moderator). Wanneer de gebruiker op close/leave knop drukt, dan wordt de Jitsi venster gesloten en de gebruiker wordt uit de conferentie/gesprek verwijderd.
+    > Hierin wordt de Jitsi venster weergegeven met close/leave knop als de parameter openConference op true staat. De toolbar buttons die bij de Jitsi venster wordt weergegeven worden aangepast naar de rol van de gebruiker (moderator/geen moderator). Wanneer de gebruiker op close/leave knop drukt, dan wordt de conversatie afgesloten.
   - ConformationPrompt
-    > Hier wordt aan de gebruiker gevraagd of hij/zij de request wil accepteren of weigeren.
+    > Hierin wordt aan de gebruiker gevraagd of hij/zij de request wil accepteren of weigeren.
   - TypeConformationPrompt
-    > Hier wordt aan de gebruiker gevraagd welke type conversatie (gesloten/open/prive) hij/zij wilt.
+    > Hierin wordt aan de gebruiker gevraagd welke type conversatie (gesloten/open/prive) hij/zij wilt.
 ### API Requests:
-  //Alle username moet nog naar sessionKey veranderd worden
-  - checkType (username, withWho.user)
-  - accpetRequest (username, withWho)
-  - declineRequest (username, withWho)
-  - closedConversation (username, typeConversationUser, conversation.type)
-  - openConversation (username, typeConversationUser, conversation.type)
-  - closedConversation (username, typeConversation, conversation.type)
-  - joinOpenConversation (username, typeConversationUser)
-  - joinClosedConversation (username, typeConversationUser, conversation.type)
-  - Conference
-    > - onLeaveRoom (username)
-    > - onCloseRoom (username)
+  - requestResponse (sessionkey, requestId, response)
+  - sendDirectRequest (sessionKey, userId, conversationType)
+  - joinConversation (sessionKey, groupId)
+  - leaveConversation (sessionKey, groupId)
+  - leaveRoom (sessionKey, roomId)
 
 ### API Responses:
-  - data.room wordt opgeslagen als conversation.room
-  - data.message wordt opgeslagen als info
+  - message in requestResponse/sendDirectRequest/joinConversation antwoord wordt opgeslagen als info.
+  - requestResponse/joinConversation antwoord wordt opgeslagen als currentConversation.
   
 ## Admin pagina
 
