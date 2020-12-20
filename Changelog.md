@@ -9,21 +9,44 @@ notable changes.
 
 ## [0.6] - 14-12-2020
 ### Added
-\+   <br />
+\+ Login is shared across pages <br />
+\+ User icon <br />
+\+ Logout button <br />
+\+ Information button <br />
+\+ Registration of users leaving rooms <br />
+
 ### Changed
-\+   <br />
+\+ Bugfix: user login was asynchronous <br />
+\+ Various bugfixes <br />
 
 ## [0.5] - 30-11-2020
 ### Added
-\+   <br />
+\+ Backend tests <br />
+\+ Interactive floor plans <br />
+\+ Error handling for API calls <br />
+\+ Sozi <br />
+\+ User list <br />
+\+ Frontend: implemented different conversations management in the API <br />
+
 ### Changed
-\+   <br />
+\+ Backend user handling <br />
+\+ Database relations between tables <br />
+\+ Connected register page with backend <br />
+\+ Various bugfixes <br />
 
 ## [0.4] - 16-11-2020
 ### Added
-\+   <br />
+\+ Frontend room view <br />
+\+ User movement <br />
+\+ API docs <br />
+\+ Conversation types <br />
+\+ Backend user handling <br />
+\+ Design documentation of API <br />
+
 ### Changed
-\+  <br />
+\+ Register page <br />
+\+ User database <br />
+\+ Various bugfixes <br />
 
 ## [0.3] - 29-10-2020
 ### Added
@@ -31,11 +54,14 @@ notable changes.
 \+ Temporary session handling <br />
 \+ Improved display of user on map <br />
 \+ Login handling <br />
+\+ Register page <br />
 \+ Ability to communicate with the database <br />
 \+ List of active users <br />
-\+ Changed coding standards <br />
 \+ Ability to invite other users to a call <br />
 \+ Ability to see other users on the map <br />
+
+### Changed
+\+ Coding standards <br />
 
 ## [0.2] - 12-10-2020
 ### Added
