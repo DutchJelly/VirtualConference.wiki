@@ -1,6 +1,6 @@
 # api layout
 
-This is a quick document that describes the general layout of the api, including the data types that the routes use.
+This document describes the layout and data types of the api.
 
 ------------------------------
 
