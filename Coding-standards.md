@@ -2,6 +2,7 @@
 
 - We use **pascalCase** for variables. 
 - Global non-constant variables are **not** allowed.
+- If a variable shouldn't or can't change, we use `const` to declare it. Otherwise we use `let`. We **never** use `var`.
 
 ### Indentation
 
@@ -13,8 +14,8 @@ We format functions and control statements like this:
 ```js
 function helloWorld() {
     // empty line
-    var helloworld1 = "hi1";
-    var helloworld2 = "hi2";
+    let helloworld1 = "hi1";
+    let helloworld2 = "hi2";
     // empty line
     if(something === 2) {
         // code here
@@ -30,6 +31,15 @@ function exception(){
     // no empty line
     if(theFunctionCanReturnInstantly) return;
     // code here
+}
+```
+#### Arrow functions
+We use arrow functions if we require the `this` scope. In nested functions it's almost always the case that the this context is required to be captured. This is an example of an arrow function and how we format them:
+```js
+const self = this;
+const arrowFunction = (arg) => {
+   assert(self === this);
+   return `[example function output] arg: ${arg}`;
 }
 ```
 
