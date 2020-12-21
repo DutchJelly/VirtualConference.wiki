@@ -99,7 +99,13 @@ We format Vue styles like this:
 }
 </style>
 ```
-
+#### Backend
+For the backend we use `TypeScript`. We try to always define types, and we don't use the `any`-type unless absolutely neccesary. A function with typescript is formatted like this:
+```ts
+const someFunction = (arg: string) => {
+   return `[example] arg:${arg}`;
+}
+```
 
 ### Branches
 
