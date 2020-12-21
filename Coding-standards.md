@@ -107,6 +107,18 @@ const someFunction = (arg: string) => {
 }
 ```
 
+### Routes
+- For routes we always use lowercase names
+- It's preferred for the routes to support post-requests instead of get-requests
+- When code in routes has to be re-used alot, middleware is used
+- We don't wrap responses in another object. The response data will just be contained in the body of the response.
+- All routes are clearly commented with `apiDoc` comments.
+- Routes check cornercases like this example:
+   ```ts
+   if(yourRequestData === undefined) 
+       return res.status(400).json({error: 'Not all fields are present in the post body.'});
+   ```
+
 ### Branches
 
 #### When to branch
