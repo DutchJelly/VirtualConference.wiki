@@ -9,24 +9,35 @@ notable changes.
 
 ## [0.6] - 14-12-2020
 ### Added
-\+ Login is shared across pages <br />
-\+ User icon <br />
+\+ User images in room view <br />
 \+ Logout button <br />
-\+ Information button <br />
+\+ Information button for rooms <br />
 \+ Registration of users leaving rooms <br />
+\+ Button to leave room <br />
+\+ Button to reposition the icons of the room view randomly <br />
 
 ### Changed
-\+ Bugfix: user login was asynchronous <br />
-\+ Various bugfixes <br />
+\+ User space now shows more smaller icons <br />
+\+ User space now will never overflow on the x-axis <br />
+\+ The onhover infobox of groups now shows more userfriendly info <br />
+\+ Groups now will expand on hover instead of on click <br />
+\+ Bugfix: user validation between pages was asynchronous, which was causing various issues <br />
+\+ Bugfix: the api always responded with an email as username <br />
+\+ Various small bugfixes <br />
 
 ## [0.5] - 30-11-2020
 ### Added
+\+ Logged in user is shared and validated across pages <br />
+\+ Automatic redirecting to login page if not logged in <br />
+\+ Automatic redirect to floorplan view if logged in <br />
 \+ Backend tests <br />
+\+ Implemented all API designs <br />
+\+ Database tables for group conversation support<br />
 \+ Interactive floor plans <br />
-\+ Error handling for API calls <br />
+\+ Better error handling for API calls <br />
 \+ Sozi <br />
 \+ User list <br />
-\+ Frontend: implemented different conversations management in the API <br />
+\+ Frontend: implemented different conversations management of the API <br />
 
 ### Changed
 \+ Backend user handling <br />
