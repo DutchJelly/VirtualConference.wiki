@@ -1,6 +1,6 @@
 # api layout
 
-This document describes the layout and data types of the api.
+This document describes the layout and data types of the api. It uses a `TypeScript` notation to describe the data types. 
 
 ------------------------------
 
