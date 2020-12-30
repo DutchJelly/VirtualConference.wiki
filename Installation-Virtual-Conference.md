@@ -11,7 +11,7 @@
 * cd VirtualConference/frontend/
 * npm install
 ### Terminal 2:
-* cd VirtyalConference/backend/
+* cd VirtualConference/backend/
 * npm install
 
 ## Step 4: Run application (development)
