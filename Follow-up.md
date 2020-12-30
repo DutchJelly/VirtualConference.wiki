@@ -12,3 +12,4 @@
 * Add chats: a global chat, an announcements 'chat' and/or private chats. These have to support permissions managing like Discord
 * Upgrade visual appearance of the map and room view
 * Add a better system for on-hover info messages
+* Implement more video chat platform like Zoom (currently is only Jitsi implemented)
