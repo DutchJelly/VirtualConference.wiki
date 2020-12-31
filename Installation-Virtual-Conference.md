@@ -15,13 +15,19 @@
 * cd VirtualConference/backend/
 * yarn install
 
-## Step 4: Run application (production mode)
+## Step 4: Run application in production mode
 ### Terminal 1:
 * yarn build
 * yarn start
 ### Terminal 2:
 * yarn build
 * yarn start
+
+## Note: Run application in developer mode
+### Terminal 1:
+* yarn run dev
+### Terminal 2:
+* yarn run dev
 
 # Change port
 There is a file named .env in the backend directory, in this file you can change the API port and the socket port.
